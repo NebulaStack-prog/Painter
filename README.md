@@ -7,7 +7,7 @@
 ## 💻 Project Run
 - Open with Java: [Painter.java](Painter.java)
   
-- Or download exe: [Painter.jar](https://github.com/NebulaStack-prog/Calculator-v.1/releases/tag/v1.0)
+- Or download exe: [Painter.jar](https://github.com/NebulaStack-prog/Painter/releases/tag/v1.0.0)
 
 ## 📄 Full Documentation
 - 🇷🇺  Russian version: [Documentation](Painter_RU.md)
