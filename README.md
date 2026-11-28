@@ -45,8 +45,6 @@ A desktop drawing application built with Java Swing, providing basic drawing too
 
 - Original Java source code: [more...](Painter.java)
 
-- To compile the original source, copy it to `Main.java` (its public class is `Main`), then run `javac -encoding UTF-8 Main.java` and `java Main`.
-
 ## 📄 Documentation
 
 - Russian documentation: [more...](Painter_RU.md)
